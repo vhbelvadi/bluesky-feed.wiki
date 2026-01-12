@@ -5,4 +5,5 @@ Bluesky is a social media website built on the Authenticated Transfer Protocol (
 ## Live demo
 
 ### [View live demo &rarr;](https://vhbelvadi.com/bluesky-feed)
-#### [View raw code for live demo &rarr;](https://gist.github.com/vhbelvadi/ccb59db0430c5c555247846c7a449249)
+
+[View raw code for live demo &rarr;](https://gist.github.com/vhbelvadi/ccb59db0430c5c555247846c7a449249)
