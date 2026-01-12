@@ -4,6 +4,10 @@ Bluesky is a social media website built on the Authenticated Transfer Protocol (
 
 ## Live demo
 
+There is a live demo available for this add-on which, to some extent, draws on the original Bluesky feed as an attempt to show the complete feature set of this add-on. Note, however, that depending on what recent posts the account in the demo page has made, not all features may be visible immediately.
+
 ### [View live demo &rarr;](https://vhbelvadi.com/bluesky-feed)
+
+The raw code powering the live demo is also available but is not plug-and-play since it uses Tailwind CSS classes. However, it should be a short step away from usage if you strip away some of those classes or install Tailwind yourself.
 
 [View raw code for live demo &rarr;](https://gist.github.com/vhbelvadi/ccb59db0430c5c555247846c7a449249)
