@@ -2,6 +2,18 @@ Bluesky is a social media website built on the Authenticated Transfer Protocol (
 
 **This add-on lets you fetch the latest posts from a Bluesky account – the Bluesky feed of that account – and display it on your Statamic-powered website.** It fetches data from Bluesky and prepares a number of antlers tags for use in your templates, which you can use as simply (plain text) or extensively (replicating the Bluesky feed) as you prefer. Note that all styling is up to you, so you can make it look almost exactly like Bluesky itself or, better yet, make it harmoious with your own website.
 
+## Features
+
+- Fetch from one Bluesky account site-wide or from multiple Bluesky accounts across different instances of this add-on
+- Limit to the last *n* posts (7 by default)
+- Disregard replies and only show posts, quotes and reposts (everything is shown by default)
+- Disregard everything except original posts
+- Show images in posts using a custom tag
+- Show details of external links in posts (title and link using custom tags)
+- Show verified status (or not)
+- Link to the profile in lieu of a follow button (which the Bluesky API currently does not support)
+- Cache fetched posts (or not) and for any specified period of time (or 5min by default)
+
 ## Live demo
 
 There is a live demo available for this add-on which, to some extent, draws on the original Bluesky feed as an attempt to show the complete feature set of this add-on. Note, however, that depending on what recent posts the account in the demo page has made, not all features may be visible immediately.
