@@ -11,7 +11,7 @@ Bluesky is a social media website built on the Authenticated Transfer Protocol (
 - Show images in posts using a custom tag
 - Show details of external links in posts (title and link using custom namespace)
 - Show details of quoted posts (using custom namespace)
-- Show verified status
+- Show verified status &#x2713;
 - Link to the profile in lieu of a follow button (which the Bluesky API currently does not support)
 - Cache fetched posts (or not) and for any specified period of time (or 5min by default)
 
