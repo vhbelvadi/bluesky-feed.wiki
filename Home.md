@@ -14,3 +14,5 @@ Bluesky is a social media website built on the Authenticated Transfer Protocol (
 - Show verified status &#x2713;
 - Link to the profile in lieu of a follow button (which the Bluesky API currently does not support)
 - Cache fetched posts (or not) and for any specified period of time (or 5min by default)
+
+**Read next:** [Installation and set-up](https://github.com/vhbelvadi/bluesky-feed/wiki/1.-Installation-and-set%E2%80%90up)
